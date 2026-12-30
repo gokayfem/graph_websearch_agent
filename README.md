@@ -56,25 +56,3 @@
 python -m app.app
 ```
 Then enter your query.
-
-## Citing this fork
-
-For the original work, please cite [john-adeojo/graph_websearch_agent](https://github.com/john-adeojo/graph_websearch_agent) and follow its citation instructions. Use the entry below to identify this fork.
-
-Fork maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
-
-<details>
-<summary>📚 <i>BibTeX</i></summary>
-
-```bibtex
-@misc{aydogan2024graphwebsearchagent,
-  author       = {{john-adeojo/graph\_websearch\_agent contributors} and Gökay Aydoğan},
-  title        = {{graph\_websearch\_agent (gokayfem fork of john-adeojo/graph\_websearch\_agent)}},
-  year         = {2024},
-  howpublished = {\url{https://github.com/gokayfem/graph_websearch_agent}},
-  note         = {GitHub fork of john-adeojo/graph\_websearch\_agent, maintained by gokayfem},
-  url          = {https://github.com/gokayfem/graph_websearch_agent}
-}
-```
-
-</details>
